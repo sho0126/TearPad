@@ -1,0 +1,28 @@
+name: TearPad
+options:
+  bundleIdPrefix: com.shinomiya.tearpad
+  deploymentTarget:
+    iOS: "17.0"
+  xcodeVersion: "16.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    TARGETED_DEVICE_FAMILY: "2"
+    INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription: "破ったページを写真に保存します"
+targets:
+  TearPad:
+    type: application
+    platform: iOS
+    sources:
+      - Sources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.shinomiya.tearpad
+        GENERATE_INFOPLIST_FILE: true
+        INFOPLIST_KEY_UILaunchScreen_Generation: true
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown"
+        INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription: "破ったページを写真に保存します"
+        CODE_SIGN_IDENTITY: "Apple Development"
+        CODE_SIGNING_REQUIRED: "YES"
+        DEVELOPMENT_TEAM: "2AP6XKJ5FA"
+        CODE_SIGN_STYLE: "Automatic"
